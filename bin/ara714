@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+RAIZ=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+BIN="$RAIZ/target/release/ara714"
+if [ -x "$BIN" ]; then
+  exec "$BIN" "$@"
+fi
+cd "$RAIZ"
+exec cargo run --release --quiet -- "$@"
