@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="300" viewBox="0 0 820 300">
+<rect width="820" height="300" fill="#141c28"/>
+<text x="36" y="46" font-family="monospace" font-size="29" font-weight="bold" fill="#e8e4d8">ARA 714 — vigia de 24h</text>
+<text x="36" y="72" font-family="monospace" font-size="16" fill="#a8b2c0">288 checks/alvo · api 99,31% · site 98,26% · meta 99,00%</text>
+<text x="36" y="114" font-family="monospace" font-size="18" fill="#e8e4d8">api · uptime 99,31%</text><rect x="270" y="96" width="427" height="22" fill="#d9a441"/><text x="36" y="142" font-family="monospace" font-size="15" fill="#a8b2c0">p95 222,0 ms</text><rect x="270" y="128" width="259" height="16" fill="#4d7ea8"/>
+<text x="36" y="200" font-family="monospace" font-size="18" fill="#e8e4d8">site · uptime 98,26%</text><rect x="270" y="182" width="423" height="22" fill="#d9a441"/><text x="36" y="228" font-family="monospace" font-size="15" fill="#a8b2c0">p95 369,0 ms</text><rect x="270" y="214" width="430" height="16" fill="#4d7ea8"/>
+</svg>
